@@ -1,0 +1,5 @@
+Aim: To print star patterns (right-angled triangle and inverted/aligned triangle) using nested loops.
+Tools/Technology: VS Code, GCC Compiler
+Description: Stars are printed row by row using nested for loops, with spacing adjusted to form two different triangle patterns.
+Concept Used: Nested for loops, pattern printing
+How to Run: Compile and run the program to view the patterns directly in the output.
