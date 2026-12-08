@@ -1,0 +1,5 @@
+Aim: To display prime numbers between a given interval using a function.
+Tools/Technology: VS Code, GCC Compiler
+Description: A user-defined function checks each number in a range for primality, and the main program prints all prime numbers found.
+Concept Used: User-defined functions, primality check
+How to Run: Run the program and enter the lower and upper bounds of the interval.
