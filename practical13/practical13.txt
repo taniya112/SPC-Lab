@@ -1,0 +1,5 @@
+Aim: To count the digits in a number and print the reverse of the number.
+Tools/Technology: VS Code, GCC Compiler
+Description: The program calculates how many digits a number has and also builds its reverse using modulus and division operations.
+Concept Used: While loop, modulus and division operators
+How to Run: Run the program and enter a number to see the digit count and reversed value.
