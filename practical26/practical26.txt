@@ -1,0 +1,5 @@
+Aim: To implement a structure for student details, store multiple students in an array, and display their information.
+Tools/Technology: VS Code, GCC Compiler
+Description: A structure is defined to hold student data, and an array of such structures is used to manage multiple student records.
+Concept Used: Structures, array of structures
+How to Run: Run the program, enter the number of students and their details, then view the displayed list.
