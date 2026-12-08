@@ -1,0 +1,5 @@
+Aim: To write a simple C program to print "Hello, C!" on the screen, including comments, and experimenting with the main() function and basic syntax.
+Tools/Technology: VS Code, GCC Compiler
+Description: A minimal C program is written to display a message, demonstrating the basic structure every C program follows.
+Concept Used: main() function, printf(), comments, basic syntax
+How to Run: Compile using "gcc filename.c -o filename" and run using ".\filename".
