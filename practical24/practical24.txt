@@ -1,0 +1,5 @@
+Aim: To multiply two matrices using multi-dimensional arrays.
+Tools/Technology: VS Code, GCC Compiler
+Description: Two matrices are read from the user, checked for compatibility, and multiplied using nested loops to produce the product matrix.
+Concept Used: 2D arrays, matrix multiplication
+How to Run: Run the program, enter the dimensions and elements of both matrices.
