@@ -1,0 +1,5 @@
+Aim: To add two distances given in feet and inches using the concept of structures.
+Tools/Technology: VS Code, GCC Compiler
+Description: Two distance values are added using structures, with proper carry-over handling when inches exceed 12.
+Concept Used: Structures, carry-over logic
+How to Run: Run the program and enter feet and inches for both distances.
