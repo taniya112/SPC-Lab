@@ -1,0 +1,5 @@
+Aim: To use the ternary operator to find the maximum of three numbers, and perform type casting between int, float, and char types.
+Tools/Technology: VS Code, GCC Compiler
+Description: The largest of three numbers is found using a nested ternary operator, followed by examples of converting values between data types.
+Concept Used: Ternary operator, type casting
+How to Run: Compile and run the program to view the maximum value and type-casting results.
