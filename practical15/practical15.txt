@@ -1,0 +1,5 @@
+Aim: To write programs using switch-case to check if an alphabet is a vowel or consonant, and to check whether a number is positive, negative, or zero.
+Tools/Technology: VS Code, GCC Compiler
+Description: Two small checks are combined in one program — one for classifying a letter and another for classifying a number using conditions.
+Concept Used: Switch-case, conditional checking
+How to Run: Run the program and enter an alphabet and then a number when prompted.
