@@ -1,0 +1,5 @@
+Aim: To use a while loop to print the sum of the first n natural numbers.
+Tools/Technology: VS Code, GCC Compiler
+Description: The program takes a number n as input and adds up all natural numbers from 1 to n using a while loop.
+Concept Used: While loop, accumulator variable
+How to Run: Run the program and enter the value of n when prompted.
