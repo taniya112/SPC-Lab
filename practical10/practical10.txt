@@ -1,0 +1,5 @@
+Aim: To calculate grades based on marks using if-else and else-if ladder, and implement a switch-case for displaying grade remarks.
+Tools/Technology: VS Code, GCC Compiler
+Description: Marks entered by the user are used to assign a grade, and a remark corresponding to that grade is displayed using switch-case.
+Concept Used: Conditional statements (if-else), switch-case
+How to Run: Run the program and enter marks when prompted to see the grade and remark.
