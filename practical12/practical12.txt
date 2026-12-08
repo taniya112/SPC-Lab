@@ -1,0 +1,5 @@
+Aim: To check whether a number is an Armstrong number or not using a for loop.
+Tools/Technology: VS Code, GCC Compiler
+Description: The program extracts each digit of a number, raises it to the power of the digit count, and compares the sum to the original number.
+Concept Used: For loop, digit extraction, power calculation
+How to Run: Run the program and enter a number to check.
