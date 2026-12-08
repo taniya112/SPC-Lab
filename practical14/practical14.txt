@@ -1,0 +1,5 @@
+Aim: To generate the Fibonacci series.
+Tools/Technology: VS Code, GCC Compiler
+Description: The program generates and prints a Fibonacci sequence up to a number of terms specified by the user.
+Concept Used: For loop, series generation
+How to Run: Run the program and enter the number of terms needed.
