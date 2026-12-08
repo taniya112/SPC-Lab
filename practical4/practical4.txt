@@ -1,0 +1,5 @@
+Aim: To write a C program to take user input of name, age, and marks in three subjects, and print the details in a formatted way.
+Tools/Technology: VS Code, GCC Compiler
+Description: The program accepts student details from the user and displays them in a neatly formatted report along with total and average marks.
+Concept Used: Variable declaration, data types, scanf(), printf(), format specifiers
+How to Run: Run the program and enter the requested inputs when prompted.
