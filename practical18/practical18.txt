@@ -1,0 +1,5 @@
+Aim: To write programs for printing the first 10 Fibonacci numbers, finding the sum of even numbers till N, and demonstrating break, continue, and goto in a loop.
+Tools/Technology: VS Code, GCC Compiler
+Description: Multiple small loop-based tasks are combined to show different ways of controlling loop execution.
+Concept Used: Loops, break, continue, goto statement
+How to Run: Compile and run the program; each section's output appears one after another.
