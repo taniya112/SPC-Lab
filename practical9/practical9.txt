@@ -1,0 +1,5 @@
+Aim: To evaluate the physics equations V = u + at, S = ut + 1/2at², T = 2a + √(b + 9c), and H = √(b² + p²).
+Tools/Technology: VS Code, GCC Compiler, math.h library
+Description: Given values are substituted into standard physics formulas, and the results are calculated and displayed.
+Concept Used: Arithmetic expressions, math.h functions (sqrt, pow)
+How to Run: Compile using "gcc filename.c -o filename -lm" (to link the math library) and run the program.
