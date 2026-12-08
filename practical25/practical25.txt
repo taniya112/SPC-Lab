@@ -1,0 +1,5 @@
+Aim: To find the transpose of a matrix using the array concept.
+Tools/Technology: VS Code, GCC Compiler
+Description: A matrix entered by the user is transposed by swapping its rows and columns into a new matrix.
+Concept Used: 2D arrays, transpose logic
+How to Run: Run the program, enter the matrix dimensions and elements to view the transpose.
