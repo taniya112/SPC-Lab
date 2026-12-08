@@ -1,0 +1,5 @@
+Aim: To demonstrate different data types and type modifiers, print their sizes using sizeof(), and perform sample arithmetic operations.
+Tools/Technology: VS Code, GCC Compiler
+Description: The memory size of various data types is displayed, followed by basic arithmetic operations on two numbers.
+Concept Used: Data types, type modifiers, sizeof() operator, arithmetic operations
+How to Run: Compile and run the program to view the sizes and calculation results.
