@@ -1,0 +1,5 @@
+Aim: To install a C compiler (GCC), set up VS Code as the IDE, compile and run the first "Hello, World!" program, and understand program structure, preprocessors, and compilation flow.
+Tools/Technology: VS Code, GCC Compiler (MinGW-w64)
+Description: GCC and VS Code are installed and configured for C programming, then a basic program is written and executed to confirm the setup works.
+Concept Used: Compiler installation, IDE setup, basic program structure
+How to Run: Open terminal in VS Code, compile using "gcc hello.c -o hello", then run using ".\hello".
