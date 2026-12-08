@@ -1,0 +1,5 @@
+Aim: To write a program using macros and preprocessor directives, using #define to create constants and demonstrating the effect of comments.
+Tools/Technology: VS Code, GCC Compiler
+Description: Constants and a macro function are defined using #define and used inside a program to calculate the area of a circle.
+Concept Used: Preprocessor directives, #define macros, comments
+How to Run: Compile and run the program; observe how macros are replaced with their values before compilation.
