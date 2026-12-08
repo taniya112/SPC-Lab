@@ -1,0 +1,5 @@
+Aim: To implement a program performing relational, logical, arithmetic, assignment, increment/decrement, and bitwise operations, displaying results clearly.
+Tools/Technology: VS Code, GCC Compiler
+Description: Various types of operators are applied on sample values and their results are printed in separate labeled sections.
+Concept Used: Arithmetic, relational, logical, assignment, increment/decrement, bitwise operators
+How to Run: Compile and run the program to see the output of each operator category.
