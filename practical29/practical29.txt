@@ -1,0 +1,5 @@
+Aim: To store information of five employees using both array of structures and array within structures.
+Tools/Technology: VS Code, GCC Compiler
+Description: Employee details, including a monthly sales array inside each structure, are stored and their total sales are calculated and displayed.
+Concept Used: Structures, array of structures, array within a structure
+How to Run: Run the program and enter details for all five employees when prompted.
