@@ -1,0 +1,5 @@
+Aim: To print a number pattern based on the multiplication of row and column indices.
+Tools/Technology: VS Code, GCC Compiler
+Description: A grid of numbers is printed where each value is the product of its row number and column number.
+Concept Used: Nested for loops, multiplication logic
+How to Run: Compile and run the program to view the printed number grid.
