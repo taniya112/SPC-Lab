@@ -1,0 +1,5 @@
+Aim: To find all duplicate elements in a given array of integers.
+Tools/Technology: VS Code, GCC Compiler
+Description: Each element of the array is compared with the others using nested loops to identify and print values that occur more than once.
+Concept Used: Arrays, nested loops, duplicate detection
+How to Run: Run the program, enter the number of elements and the array values.
